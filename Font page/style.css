@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(islam.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+nav{
+    width: 100%;
+    border: 2px solid;
+    background-color: #02B3E3;
+    border-radius: 15px;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+}
+nav ul li{
+    list-style: none;
+    padding: 20px 40px;
+    /* border: 2px solid; */
+}
+nav ul li a{
+    text-decoration: none;
+    color: #822619;
+    font-size: 40px;
+}
+nav ul li a:hover{
+    padding: 20px;
+    background-color: #E7C3A0;
+}
+div{
+    width: 400px;
+    margin: 20px auto;
+    background-color: #a8ca6a86;
+}
+h1{
+    font-size: 25px;
+}
+p{
+    font-size: 18px;
+    color: #e6091be0;
+}
